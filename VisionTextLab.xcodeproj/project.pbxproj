@@ -1,0 +1,354 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		103F5EAC618ABB44BA1FBB64 /* TextRecognizing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C1F8EEFF8B8AD501925265E /* TextRecognizing.swift */; };
+		149CF58DD318C034416B1D17 /* RecognizedTextLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E53B78FBFDC9C6E3E22096AD /* RecognizedTextLine.swift */; };
+		1DCF224B236F49567F48E48B /* TextRecognitionError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42EDC588E4F0035B2CB10315 /* TextRecognitionError.swift */; };
+		2A9A80653A9536A07805224E /* TextRecognitionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56E7AEE934C275FE882F8350 /* TextRecognitionViewModel.swift */; };
+		7D4AF8441CBC5F19D1D02FE0 /* VisionTextRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B14AC0044BA79AF4D83F1D57 /* VisionTextRecognitionService.swift */; };
+		81BFC1B7BA4FA0A0169C095E /* VisionTextLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE7CB7D3C60396F7CCE4F9E /* VisionTextLabApp.swift */; };
+		89C163ABE6E91E921F7C690D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 505ACE43CF7CD29960CECD25 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2AE7CB7D3C60396F7CCE4F9E /* VisionTextLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionTextLabApp.swift; sourceTree = "<group>"; };
+		42EDC588E4F0035B2CB10315 /* TextRecognitionError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextRecognitionError.swift; sourceTree = "<group>"; };
+		505ACE43CF7CD29960CECD25 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		56E7AEE934C275FE882F8350 /* TextRecognitionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextRecognitionViewModel.swift; sourceTree = "<group>"; };
+		8C1F8EEFF8B8AD501925265E /* TextRecognizing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextRecognizing.swift; sourceTree = "<group>"; };
+		98F805EBE67B394B65A4130E /* VisionTextLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = VisionTextLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B14AC0044BA79AF4D83F1D57 /* VisionTextRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionTextRecognitionService.swift; sourceTree = "<group>"; };
+		E53B78FBFDC9C6E3E22096AD /* RecognizedTextLine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecognizedTextLine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		048AEB64E2C5612B33724927 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E53B78FBFDC9C6E3E22096AD /* RecognizedTextLine.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5CE0B9395D3B2ACE6CD6300F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2AE7CB7D3C60396F7CCE4F9E /* VisionTextLabApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		61B38889721F8B2D293FCE40 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				56E7AEE934C275FE882F8350 /* TextRecognitionViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		64941B2AA84D1D6FDB193B31 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				42EDC588E4F0035B2CB10315 /* TextRecognitionError.swift */,
+				8C1F8EEFF8B8AD501925265E /* TextRecognizing.swift */,
+				B14AC0044BA79AF4D83F1D57 /* VisionTextRecognitionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		79F33DFE975AF0E65C203ECF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				98F805EBE67B394B65A4130E /* VisionTextLab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9F1A0DA550770778A8FFB41B = {
+			isa = PBXGroup;
+			children = (
+				B7B4E058D54A64A323433837 /* Sources */,
+				79F33DFE975AF0E65C203ECF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B7B4E058D54A64A323433837 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				5CE0B9395D3B2ACE6CD6300F /* App */,
+				048AEB64E2C5612B33724927 /* Models */,
+				64941B2AA84D1D6FDB193B31 /* Services */,
+				61B38889721F8B2D293FCE40 /* ViewModels */,
+				D3383D40625877CFECC457B9 /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		D3383D40625877CFECC457B9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				505ACE43CF7CD29960CECD25 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2DD061E55166099E3232B9DB /* VisionTextLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B3DDCE550772D5269CAF9A0B /* Build configuration list for PBXNativeTarget "VisionTextLab" */;
+			buildPhases = (
+				7CDDA2AD9FDDE9A2E2A62625 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VisionTextLab;
+			packageProductDependencies = (
+			);
+			productName = VisionTextLab;
+			productReference = 98F805EBE67B394B65A4130E /* VisionTextLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		92F1F7E3207E4D98EFC35893 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = CAF864EB410506AE573E9A68 /* Build configuration list for PBXProject "VisionTextLab" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9F1A0DA550770778A8FFB41B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2DD061E55166099E3232B9DB /* VisionTextLab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7CDDA2AD9FDDE9A2E2A62625 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89C163ABE6E91E921F7C690D /* ContentView.swift in Sources */,
+				149CF58DD318C034416B1D17 /* RecognizedTextLine.swift in Sources */,
+				1DCF224B236F49567F48E48B /* TextRecognitionError.swift in Sources */,
+				2A9A80653A9536A07805224E /* TextRecognitionViewModel.swift in Sources */,
+				103F5EAC618ABB44BA1FBB64 /* TextRecognizing.swift in Sources */,
+				81BFC1B7BA4FA0A0169C095E /* VisionTextLabApp.swift in Sources */,
+				7D4AF8441CBC5F19D1D02FE0 /* VisionTextRecognitionService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0D1564F510F2E81A9FE4CD1C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Vision Text Lab";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Select a photo to extract text using on-device Vision APIs.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.visiontextlab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3F944EB446162ED20B0D8859 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		8A3F72078EB6A9BA3819DA46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A519770B1FC8FC38FCACDAB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Vision Text Lab";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Select a photo to extract text using on-device Vision APIs.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.visiontextlab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B3DDCE550772D5269CAF9A0B /* Build configuration list for PBXNativeTarget "VisionTextLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D1564F510F2E81A9FE4CD1C /* Debug */,
+				A519770B1FC8FC38FCACDAB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CAF864EB410506AE573E9A68 /* Build configuration list for PBXProject "VisionTextLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A3F72078EB6A9BA3819DA46 /* Debug */,
+				3F944EB446162ED20B0D8859 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 92F1F7E3207E4D98EFC35893 /* Project object */;
+}
